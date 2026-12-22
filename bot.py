@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 # Бот токенін орта айнымалысынан немесе тікелей осында көрсетіңіз
 load_dotenv()
 TOKEN = os.getenv("BOT_TOKEN")
-DATA_FILE = os.getenv("DATA_FILE")
+DATA_FILE = os.getenv("DATA_FILE") or "user.json"
 
 # Пайдаланушы деректерін жадыда сақтайтын сөздік: {str(user_id): {"name": ..., "color": ...}}
 user_data: dict[str, dict[str, str]] = {}
